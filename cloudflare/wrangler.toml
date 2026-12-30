@@ -1,0 +1,6 @@
+name = "webblox"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+ORIGIN = "https://jamesxu.tail36cfda.ts.net"
